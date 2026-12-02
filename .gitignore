@@ -1,0 +1,21 @@
+
+# Source datasets and intermediate data
+/data/
+
+# Virtual environments
+.venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Local development settings
+.vscode/
+.env

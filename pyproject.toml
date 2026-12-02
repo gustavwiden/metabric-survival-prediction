@@ -1,0 +1,24 @@
+
+[project]
+name = "metabric-survival-prediction"
+version = "0.1.0"
+description = "Breast cancer survival prediction using clinical and gene expression data from METABRIC."
+readme = "README.md"
+requires-python = ">=3.13.2,<3.14"
+
+dependencies = [
+    "numpy==2.2.4",
+    "scipy==1.18.1",
+    "pandas==3.1.1",
+    "scikit-learn==1.9.1",
+    "scikit-survival==0.28.0",
+    "lifelines==0.30.0",
+    "matplotlib==3.11.2",
+    "seaborn==0.13.2",
+    "statsmodels==0.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel==7.2.0",
+]
